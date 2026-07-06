@@ -1,0 +1,90 @@
+/* Accordion Container */
+.accordion-section {
+  width: 600px;
+  margin: 60px auto;
+  background: #ffffff;
+  border: 1px solid #dfe3e8;
+  border-radius: 14px;
+  padding: 20px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+}
+
+/* Heading */
+.accordion-section h3 {
+  margin: 0;
+  font-size: 26px;
+  color: #1f2937;
+}
+
+/* Divider */
+.accordion-line {
+  width: 100%;
+  height: 1px;
+  background: #d6dbe1;
+  margin: 18px 0 24px;
+}
+
+/* Accordion Item */
+.accordion-title {
+  border: 1px solid #e3e8ef;
+  border-radius: 10px;
+  overflow: hidden;
+  margin-bottom: 16px;
+  background: #ffffff;
+  transition: all 0.25s ease;
+}
+
+.accordion-title:hover {
+  border-color: #3b82f6;
+  box-shadow: 0 4px 12px rgba(59, 130, 246, 0.12);
+}
+
+/* Header Button */
+.accordion-btn {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  padding: 18px 20px;
+
+  background: #f8fafc;
+  border: none;
+  outline: none;
+
+  cursor: pointer;
+
+  font-size: 17px;
+  font-weight: 600;
+  color: #1f2937;
+
+  text-align: left;
+
+  transition: background-color 0.25s ease;
+}
+
+.accordion-btn:hover {
+  background: #eef4ff;
+}
+
+/* Content */
+.accordion-content {
+  padding: 18px 20px;
+  background: #ffffff;
+  color: #4b5563;
+  font-size: 15px;
+  line-height: 1.7;
+  border-top: 1px solid #eceff3;
+}
+
+/* Optional Arrow */
+.arrow {
+  font-size: 18px;
+  color: #2563eb;
+  transition: transform 0.3s ease;
+}
+
+/* Rotate when expanded */
+.arrow.open {
+  transform: rotate(180deg);
+}
