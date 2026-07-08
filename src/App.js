@@ -15,8 +15,8 @@ function App() {
         {/* <Accordion/> */}
         {/* <Tab/> */}
         {/* <ChipInput/> */}
-        <Main/>
-        <ToastContainer/>
+        <Main />
+        <ToastContainer />
       </div>
     </React.StrictMode>
   );
