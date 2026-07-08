@@ -1,0 +1,66 @@
+
+.container {
+  width: 600px;
+  margin: 80px auto;
+}
+
+h1 {
+  margin-bottom: 25px;
+}
+
+.progress-container {
+  position: relative;
+  width: 100%;
+  height: 40px;
+  background: #ddd;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.progress-fill {
+  height: 100%;
+  transition: width 0.3s ease;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.progress-text {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: bold;
+}
+
+.progress-text,
+.progress-empty-text {
+  font-weight: bold;
+  color: white;
+}
+
+.progress-empty-text {
+  color: black;
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.controls {
+  display: flex;
+  gap: 16px;
+  margin-top: 20px;
+}
+
+button {
+  padding: 10px 18px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+button:disabled {
+  cursor: not-allowed;
+  opacity: 0.6;
+}
