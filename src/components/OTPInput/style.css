@@ -1,0 +1,13 @@
+.container {
+  width: 500px;
+  margin: 50px auto;
+}
+
+.otp-input {
+  height: 50px;
+  width: 50px;
+  padding: 12px;
+  font-size: 30px;
+  text-align: center;
+  margin:8px;
+}

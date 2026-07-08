@@ -5,7 +5,8 @@ import "./App.css";
 // import Accordion from "./components/Accordion/Accordion";
 // import Tab from "./components/Tab/Tab";
 // import ChipInput from "./components/Chip/ChipInput";
-import Main from "./components/ProgressBar/Main";
+// import Main from "./components/ProgressBar/Main";
+import OTPInput from "./components/OTPInput/OTPInput";
 
 function App() {
   return (
@@ -15,7 +16,8 @@ function App() {
         {/* <Accordion/> */}
         {/* <Tab/> */}
         {/* <ChipInput/> */}
-        <Main />
+        {/* <Main /> */}
+        <OTPInput/>
         <ToastContainer />
       </div>
     </React.StrictMode>
